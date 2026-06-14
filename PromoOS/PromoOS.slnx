@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/PromoOS.Tests/PromoOS.Tests.csproj" />
+  <Project Path="src/PromoOS.Web/PromoOS.Web.csproj" />
+</Solution>
